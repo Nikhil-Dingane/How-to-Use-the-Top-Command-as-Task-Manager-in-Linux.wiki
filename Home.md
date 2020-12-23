@@ -1,0 +1,1 @@
+![image](https://github.com/Nikhil-Dingane/How-to-Use-the-Top-Command-as-Task-Manager-in-Linux/blob/main/images/Screenshot%20from%202020-12-23%2012-48-47.png)Welcome to the How-to-Use-the-Top-Command-as-Task-Manager-in-Linux wiki!
